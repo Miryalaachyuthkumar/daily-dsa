@@ -534,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/Miryalaachyuthkumar/daily-dsa/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3894-traffic-signal-color](https://github.com/Miryalaachyuthkumar/daily-dsa/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/Miryalaachyuthkumar/daily-dsa/tree/master/3945-digit-frequency-score) |
+| [3959-check-good-integer](https://github.com/Miryalaachyuthkumar/daily-dsa/tree/master/3959-check-good-integer) |
 ## Greedy
 |  |
 | ------- |
@@ -665,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/Miryalaachyuthkumar/daily-dsa/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Miryalaachyuthkumar/daily-dsa/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/Miryalaachyuthkumar/daily-dsa/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/Miryalaachyuthkumar/daily-dsa/tree/master/3959-check-good-integer) |
 ## Matrix
 |  |
 | ------- |
